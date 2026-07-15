@@ -1,0 +1,40 @@
+{
+  "best_model_name": "Gradient Boosting",
+  "best_model_accuracy": 0.9083,
+  "metrics": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8838
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8912
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.9083
+    }
+  ],
+  "feature_columns": [
+    "Gender",
+    "Education",
+    "Marital Status",
+    "Home Status",
+    "Employment Type",
+    "Region",
+    "Industry",
+    "Has Mortgage",
+    "Prior Default",
+    "Age",
+    "Annual Income($)",
+    "Employment Years",
+    "Months At Address",
+    "Credit Score",
+    "Num Credit Cards",
+    "Credit Utilization(%)",
+    "Num Late Payments",
+    "Num Inquiries 6M",
+    "Monthly Debt($)",
+    "Savings Balance($)"
+  ]
+}
